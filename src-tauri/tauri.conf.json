@@ -1,6 +1,6 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "tauri-app",
+  "productName": "Sistema Economico",
   "version": "0.1.0",
   "identifier": "centro.andaluz",
   "build": {
@@ -13,8 +13,8 @@
     "windows": [
       {
         "title": "Sistema de Ventas",
-        "width": 1050,
-        "height": 736,
+        "width": 1366,
+        "height": 768,
         "resizable": false,
         "fullscreen": false
       }
